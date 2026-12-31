@@ -89,7 +89,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # asset 24.11 shipped, so the URL is built from TARGETARCH. Production is
 # x86_64; arm64 is here so the image also builds natively on an Apple Silicon
 # Mac, which is how upgrades get rehearsed off-prod (bead flashgen-mfb).
-ARG ANKI_VERSION=26.09.3
+ARG ANKI_VERSION=26.11
 ARG TARGETARCH
 RUN set -eux; \
     case "${TARGETARCH:-amd64}" in \

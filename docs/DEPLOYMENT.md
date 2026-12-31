@@ -25,7 +25,7 @@ mcp.ssaito.net ──► Cloudflare ──► cloudflared tunnel (host systemd)
                                           │ http://anki:8765  (flashgen-net, private)
                                           ▼
                            ┌─────────────────────────────┐
-                           │ flashgen-anki container      │  Xvfb + Anki 26.09.3 (Qt6)
+                           │ flashgen-anki container      │  Xvfb + Anki 26.11 (Qt6)
                            │  AnkiConnect (:8765)         │  + flashgen-sync addon
                            │  anki-data volume (profile)  │  ──► AnkiWeb (auto-login + sync)
                            └─────────────────────────────┘
